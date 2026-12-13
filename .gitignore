@@ -1,0 +1,6 @@
+kit/
+CANDIDATES.md
+SUBMISSION.md
+*.tar.gz
+prompt.txt
+__pycache__/
